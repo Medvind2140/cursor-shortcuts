@@ -1,0 +1,42 @@
+{
+  "name": "folder-shortcuts",
+  "displayName": "Folder Shortcuts",
+  "description": "Fast folder jump shortcuts",
+  "version": "0.1.2",
+  "publisher": "Medvind2140",
+  "engines": { "vscode": "^1.80.0" },
+  "activationEvents": ["onStartupFinished"],
+  "main": "./extension.js",
+  "contributes": {
+    "views": {
+      "explorer": [{
+        "id": "folderShortcutsView",
+        "name": "Shortcuts"
+      }]
+    },
+    "commands": [{
+      "command": "folderShortcuts.addCurrentFolder",
+      "title": "Add to Shortcuts"
+    }, {
+      "command": "folderShortcuts.openFolder",
+      "title": "Open Folder"
+    }, {
+      "command": "folderShortcuts.openFile",
+      "title": "Open File"
+    }, {
+      "command": "folderShortcuts.removeShortcut",
+      "title": "Remove Shortcut"
+    }],
+    "menus": {
+      "explorer/context": [{
+        "command": "folderShortcuts.addCurrentFolder",
+        "group": "navigation",
+        "when": "explorerResourceIsFolder || !explorerResourceIsFolder"
+      }],
+      "view/item/context": [{
+        "command": "folderShortcuts.removeShortcut",
+        "when": "view == folderShortcutsView && (viewItem == folderShortcut || viewItem == fileShortcut)"
+      }]
+    }
+  }
+}
