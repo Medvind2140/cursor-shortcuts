@@ -7,7 +7,6 @@ Fast Explorer Section for instant folder jumping from anywhere in VS Code/Cursor
 1. Install the `.vsix` file via Extensions → ... → Install from VSIX
 2. Open any file/folder in Explorer
 3. Right-click folder or file → **"Add Current Folder or File to Shortcuts"**
-4. **Shortcuts panel appears in Activity Bar** (📁 icon)
 
 ## Usage
 - **Click any shortcut** → Explorer instantly jumps/expands to that folder OR open file in editor(<20ms)

@@ -1,0 +1,10 @@
+# Self and legacy / heavy dirs when packing from repo root
+.aiignore
+.cursorignore
+.gitignore 
+
+node_modules/
+.git/
+
+# codebase-tools outputs
+.cb/ 
